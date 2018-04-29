@@ -12,3 +12,9 @@ Idag har jag fixat inloggning, registrering, samt lite layout-objekt. Jag fick l
 
 ### 2018-04-23
 Idag har jag lagt till frågor och lagt till lite info på sin profil. När jag skulle få reda på information om frågeställaren fick jag lite problem då jag bara hade dess ID och inte objektet. Jag tänkte skicka in två listor, en med frågorna och en med frågeställarna. Problemet med det är att det är onödigt krångligt och ville inte ta risken att något skulle bli fel, så det står fel avsändare på fel fråga. Det är en integritetsfråga, så det inte ser ut som att någon annan ställt en fråga de inte har. För att eliminera de riskerna och svårigheterna skapade jag en klass, eller modell, för en fråga, där jag har frågeställarens hash/dictionary samt dess likes med. Jag är nöjd med den lösningen. Nästa gång ska jag fixa kommentarer till frågorna.
+
+### 2018-04-24
+Idag har jag lagt till en "like"-knapp på frågor. Nästa gång får jag fixa kommentarer till frågorna istället.
+
+### 2018-04-26
+Idag har jag lagt till svar på frågorna. Jag döpte om dem från "comments" till "answers" då jag ansåg det mer relevant. Jag har även lagt till så den sorterar svaren efter likes och inte efter publiceringsdatum. Här hade jag förväntat mig att jag hade behövt göra en algoritm för att fixa detta, men det visade sig att det fanns en inbyggd funktion för att sortera en lista baserat på en variabel i klassen som man har en lista på. Det gjorde allt mycket lättare. Jag har även lagt till uppladdning av avatar. I början hade jag problem med att om man laddade upp en bild med samma namn som en som redan fanns skrev den nya bilden över den gamla. Jag gjorde då en nödlösning då jag inte ville lägga för mycket tid på en grej som slutanvändaren inte ens kommer märka. Jag lade bara till en nolla efter namnet tills det är unikt. Detta kan skapa riktigt långa filnamn, men kände inte att jag behövde lägga massa tid på det nu. Nästa gång ska jag fixa "account settings"-sidan.
